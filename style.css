@@ -227,10 +227,10 @@ section {
 }
 
 .btn-three {
-  padding: 15px 83px;
+  padding: 15px 10px;
   background: linear-gradient(265.23deg, #237249 6.79%, #35C66B 97.2%);
   color: #DADADA;
-  border-radius: 85px;
+  border-radius: 80px;
   font-size: 24px;
   font-weight: 400;
   line-height: 146%;
@@ -238,11 +238,13 @@ section {
   cursor: pointer;
   border: none;
   margin-top:-5000px;
+  width: 350px;
+  height: 75px;
 }
 
 .btn3 {
   position: absolute;
-  top: 600px;
+  top: 650px;
   left:60px ;
 }
 
@@ -407,8 +409,10 @@ section {
 }
 
 .events-chiziq {
-  margin-left: -700px;
-  margin-top: 200px;
+  margin-right: -600px;
+  margin-top: 10px;
+  margin-left: -150px;
+  z-index: -2;
 }
 
 .p-five {
@@ -431,7 +435,12 @@ section {
 }
 
 .events-img {
-  margin-top: 5px;
+  position: relative;
+}
+
+.events-img-one {
+  display: flex;
+  gap: 50px;
 }
 
 .events-img-top {
@@ -445,9 +454,60 @@ section {
   height: 260px;
   background-repeat: no-repeat;
   background-size: cover;
+  z-index: -1;
+}
+
+.cofee1 {
+  background-image: url("./img/main-img/events-img/events-kitchen-img.svg");
+  border-radius: 30px;
+  width: 614px;
+  height: 260px;
+  background-repeat: no-repeat;
+  background-size: cover;
 }
 
 .h5-four {
-  
+  font-weight: 500;
+  font-size: 32px;
+  /* margin-top: 40px; */
+  padding-left: 30px;
+  line-height: 45px;
+  color: white;
+}
+
+.btn5 {
+  position: absolute;
+  top: 160px;
+  left: 40px;
+}
+
+.btn5-1 {
+  position: absolute;
+  top: 160px;
+  left: 40px;
+}
+
+.btn-five1{
+  width: 168px;
+  height: 75px;
+  border-radius: 83px;
+  background: linear-gradient(265.23deg, #237249 6.79%, #35C66B 97.2%);
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 146%;
+  letter-spacing: -3%;
+  color:white
+}
+
+.btn-five{
+  width: 168px;
+  height: 75px;
+  border-radius: 83px;
+  background: linear-gradient(265.23deg, #237249 6.79%, #35C66B 97.2%);
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 146%;
+  letter-spacing: -3%;
+  color:white
 }
 /* MAIN-END */
